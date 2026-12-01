@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search>
+  
+  
+  
+  <entry>
+    <title>第一篇文章</title>
+    <link href="/2026/12/hello-world/"/>
+    <url>/2026/12/hello-world/</url>
+    
+    <content type="html"><![CDATA[<p>这是新站的第一篇占位文章，确认构建链路跑通后删掉即可。</p><h2 id="检查项"><a href="#检查项" class="headerlink" title="检查项"></a>检查项</h2><ul><li>首页能正常渲染</li><li>文章页代码块高亮正常</li><li>归档、标签、分类页都能打开</li></ul>]]></content>
+    
+    
+    <categories>
+      
+      <category>杂记</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>随笔</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  
+</search>
