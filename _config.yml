@@ -1,0 +1,104 @@
+# Hexo Configuration
+## Docs: https://hexo.io/docs/configuration.html
+
+# Site
+## ↓↓↓ 全部要换成新身份，不要沿用旧站的任何字符串 ↓↓↓
+title: 'TODO 站名'
+subtitle: ''
+description: 'TODO 一句话简介'
+keywords:
+author: 'TODO 作者名'
+language: zh-CN
+timezone: 'Asia/Shanghai'
+
+# URL
+## 填新号的 Pages 地址，不要留 http://example.com（旧站就是没改，canonical 全错）
+url: https://ailveas.github.io
+root: /
+permalink: :year/:month/:title/
+permalink_defaults:
+pretty_urls:
+  trailing_index: false
+  trailing_html: false
+
+# Directory
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+
+# Writing
+new_post_name: :year-:month-:day-:title.md
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: true
+relative_link: false
+future: true
+syntax_highlighter: highlight.js
+highlight:
+  line_number: true
+  auto_detect: false
+  tab_replace: ''
+  wrap: true
+  hljs: false
+prismjs:
+  preprocess: false
+  line_number: true
+  tab_replace: ''
+
+# Home page setting
+index_generator:
+  path: ''
+  per_page: 8
+  order_by: -date
+
+# Category & Tag
+default_category: uncategorized
+category_map:
+tag_map:
+
+# Metadata elements
+meta_generator: true
+
+# Date / Time format
+date_format: YYYY-MM-DD
+time_format: HH:mm
+updated_option: 'mtime'
+
+# Pagination
+per_page: 8
+pagination_dir: page
+
+# Include / Exclude file(s)
+include:
+exclude:
+ignore:
+
+# Extensions
+theme: fluid
+
+# Feed / Sitemap（旧站没装，新站装上，顺便也是差异化）
+feed:
+  type: atom
+  path: atom.xml
+  limit: 20
+sitemap:
+  path: sitemap.xml
+
+# Deployment
+## 组织 Ailveas 的 Pages 仓库；源码留在 main，构建产物推到 gh-pages
+deploy:
+  type: git
+  repo: git@github.com:Ailveas/Ailveas.github.io.git
+  branch: gh-pages
+  message: 'site update: {{ now("YYYY-MM-DD HH:mm") }}'
