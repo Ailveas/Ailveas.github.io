@@ -5,3 +5,5 @@ db.json
 *.log
 .DS_Store
 Thumbs.db
+.npm-cache/
+.tmp/
