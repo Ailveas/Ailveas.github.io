@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://ailveas.github.io/2026/12/hello-world/</loc>
+    
+    <lastmod>2026-12-02</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://ailveas.github.io/about/</loc>
     
     <lastmod>2026-12-01</lastmod>
@@ -21,15 +30,6 @@
   
   <url>
     <loc>https://ailveas.github.io/categories/</loc>
-    
-    <lastmod>2026-12-01</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://ailveas.github.io/2026/12/hello-world/</loc>
     
     <lastmod>2026-12-01</lastmod>
     
