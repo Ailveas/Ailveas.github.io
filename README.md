@@ -38,3 +38,16 @@ categories: [随笔]
 
 GitHub Pages 的 CDN 缓存是 10 分钟，发布后最多等这么久才会在裸链接上看到新内容。
 急的话在 URL 后面加 `?v=1` 绕过缓存查看。
+
+## 反索引开关
+
+站点默认不让搜索引擎收录，靠两个文件：
+
+| 文件 | 作用 |
+| --- | --- |
+| `source/robots.txt` | 告诉所有爬虫 `Disallow: /`，整站禁止抓取 |
+| `scripts/noindex.js` | Hexo 过滤器，给每个 HTML 页面的 `<head>` 注入 `<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">` |
+
+两者要一起用：robots.txt 挡不住被人贴链接后的直接抓取，noindex 挡不住不守规矩的爬虫。
+
+想恢复被收录：删掉这两个文件，重新发布，再去 Google Search Console 提交 sitemap.xml。索引消失通常要几天到几周。
