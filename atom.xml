@@ -10,7 +10,7 @@
   <rights>All rights reserved 2026, 如生</rights>
   <subtitle>栩栩如生</subtitle>
   <title>如果你能看到的话</title>
-  <updated>2026-12-02T02:24:32.748Z</updated>
+  <updated>2026-12-02T02:30:08.421Z</updated>
   <entry>
     <author>
       <name>如生</name>
@@ -18,22 +18,18 @@
     <category term="杂记" scheme="https://ailveas.github.io/categories/%E6%9D%82%E8%AE%B0/"/>
     <category term="随笔" scheme="https://ailveas.github.io/tags/%E9%9A%8F%E7%AC%94/"/>
     <content>
-      <![CDATA[<blockquote><blockquote><blockquote><p>我想写些什么？</p></blockquote></blockquote></blockquote><p>一首听上去很触动的歌——《不要怕&amp;啊杰咯》，也许是陌生的语言的加持吧？<br>尽管我并不会思乡，但却总是爱听诉说乡愁的歌呢</p>]]>
+      <![CDATA[<blockquote><p>我想写些什么？</p></blockquote><p>一首听上去很触动的歌——《不要怕&amp;啊杰咯》，也许是陌生的语言的加持吧？<br>尽管我并不会思乡，但却总是爱听诉说乡愁的歌呢</p>]]>
     </content>
-    <id>https://ailveas.github.io/2026/12/hello-world/</id>
-    <link href="https://ailveas.github.io/2026/12/hello-world/"/>
+    <id>https://ailveas.github.io/2026/12/%E4%B9%A1/</id>
+    <link href="https://ailveas.github.io/2026/12/%E4%B9%A1/"/>
     <published>2026-12-02T02:24:00.000Z</published>
     <summary>
       <![CDATA[<blockquote>
-<blockquote>
-<blockquote>
 <p>我想写些什么？</p>
 </blockquote>
-</blockquote>
-</blockquote>
-<p>一首听上去很触动的歌——《不要怕&amp;啊杰咯》，也许是陌生的语言的加持吧？<b]]>
+<p>一首听上去很触动的歌——《不要怕&amp;啊杰咯》，也许是陌生的语言的加持吧？<br>尽管我并不会思乡，但却总是爱听诉说乡愁的歌呢</p>]]>
     </summary>
     <title>听到的歌</title>
-    <updated>2026-12-02T02:24:32.748Z</updated>
+    <updated>2026-12-02T02:30:08.421Z</updated>
   </entry>
 </feed>
