@@ -4,7 +4,7 @@
 # Site
 ## ↓↓↓ 全部要换成新身份，不要沿用旧站的任何字符串 ↓↓↓
 title: '如果你能看到的话'
-subtitle: ''
+subtitle: '栩栩如生'
 description: '栩栩如生'
 keywords:
 author: '如生'
@@ -101,4 +101,4 @@ deploy:
   type: git
   repo: git@github.com:Ailveas/Ailveas.github.io.git
   branch: gh-pages
-  message: 'site update: {{ now("YYYY-MM-DD HH:mm") }}'
+  message: 'deploy: publish site'
